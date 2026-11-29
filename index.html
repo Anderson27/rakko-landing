@@ -263,6 +263,14 @@ h3 { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
 .btn-plano-light:hover { background: var(--line-soft); }
 .plano-nota { font-size: 12.5px; color: var(--ink-mute); text-align: center; margin-top: 13px; }
 .planos-note { text-align: center; font-size: 14px; color: var(--ink-soft); margin-top: 32px; line-height: 1.7; }
+.plano-lista { list-style: none; padding: 0; margin: 0 0 26px; display: flex; flex-direction: column; gap: 10px; }
+.plano-lista li { font-size: 14px; color: var(--ink-soft); line-height: 1.5; padding-left: 24px; position: relative; }
+.plano-lista li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 600; }
+.plano-lista li strong { color: var(--ink); font-weight: 500; }
+.plano-lista .titulo-lista { padding-left: 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-mute); }
+.plano-lista .titulo-lista::before { content: none; }
+.plano-pro-selo { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; background: #E6CF9E; color: var(--ink); border-radius: 999px; padding: 3px 10px; margin-left: 8px; vertical-align: 2px; }
+.plano-nota a { color: var(--ink); text-decoration: underline; }
 
 /* ── FAQ ─────────────────────────────── */
 .faq-item {
@@ -662,39 +670,59 @@ h3 { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
 <!-- BLOCO 14 — PLANOS -->
 <section class="section-warm" id="planos">
   <div class="container">
-    <div style="text-align:center; max-width:560px; margin:0 auto;">
+    <div style="text-align:center; max-width:600px; margin:0 auto;">
       <div class="eyebrow">Preço</div>
-      <h2>Escolha como você quer <em>usar o Rakko</em>.</h2>
-      <p class="lead" style="margin-top:14px;">Todos os recursos em qualquer plano. Sem precisar escolher entre básico e avançado.</p>
+      <h2>Escolha o plano da <em>sua loja</em>.</h2>
+      <p class="lead" style="margin-top:14px;">Comece com 15 dias grátis com tudo liberado, inclusive o Pro. Depois, fique no plano que fizer sentido para você.</p>
     </div>
 
-    <div class="planos-wrap">
-      <!-- MENSAL -->
+    <div class="planos-wrap" style="max-width:760px; align-items:start;">
+      <!-- RAKKO -->
       <div class="plano">
         <div class="plano-tag" style="background:var(--green);">15 dias grátis</div>
-        <div class="plano-tipo">Mensal</div>
+        <div class="plano-tipo">Rakko</div>
         <div class="plano-preco">R$59<small>,99</small></div>
         <p class="plano-por">por mês</p>
-        <p class="plano-desc">Tenha acesso aos recursos do Rakko para administrar sua loja.</p>
+        <p class="plano-desc">Tudo para administrar a loja no dia a dia.</p>
         <hr>
+        <ul class="plano-lista">
+          <li><strong>Caixa (PDV)</strong> com pagamento dividido</li>
+          <li><strong>Estoque</strong> por cor e tamanho, etiquetas e contagem</li>
+          <li><strong>Clientes</strong>, aniversariantes e cashback</li>
+          <li><strong>Condicional</strong> e trocas</li>
+          <li><strong>Catálogo digital</strong> com pedidos pelo WhatsApp</li>
+          <li><strong>Financeiro</strong>, caixa e relatórios de vendas</li>
+        </ul>
         <a href="https://app.rakko.com.br/cadastro" class="btn-plano btn-plano-light">Começar agora</a>
         <p class="plano-nota">Sem fidelidade. Cancele quando quiser.</p>
       </div>
 
-      <!-- ANUAL -->
+      <!-- RAKKO PRO -->
       <div class="plano destaque">
-        <div class="plano-tag">Economize R$89,89</div>
-        <div class="plano-tipo">Anual</div>
-        <div class="plano-preco">R$629<small>,99</small></div>
-        <p class="plano-por">por ano</p>
-        <span class="plano-economia">Equivale a R$52,49 por mês</span>
+        <div class="plano-tag">Mais completo</div>
+        <div class="plano-tipo">Rakko <span class="plano-pro-selo">PRO</span></div>
+        <div class="plano-preco">R$119<small>,90</small></div>
+        <p class="plano-por">por mês</p>
+        <p class="plano-desc">Para a loja que quer vender mais e trabalhar menos.</p>
         <hr>
-        <a href="https://wa.me/5584981022946?text=Quero%20assinar%20o%20plano%20anual%20do%20Rakko%20(R%24629%2C99)" target="_blank" class="btn-plano btn-plano-dark">Assinar plano anual</a>
-        <p class="plano-nota">Fale com a gente para contratar</p>
+        <ul class="plano-lista">
+          <li class="titulo-lista">Tudo do Rakko, mais:</li>
+          <li><strong>Lembretes do dia</strong> no WhatsApp: aniversário, cashback vencendo, peça que chegou</li>
+          <li><strong>Promoções e cupons</strong> aplicados sozinhos no caixa</li>
+          <li><strong>Metas de venda</strong> da loja e de cada vendedora</li>
+          <li><strong>Análise de estoque</strong>: o que repor, curva ABC e giro</li>
+          <li><strong>Entrada de nota pelo XML</strong> do fornecedor</li>
+          <li><strong>Logins de vendedora</strong> com permissões</li>
+          <li><strong>Importação</strong> de produtos e clientes por planilha</li>
+        </ul>
+        <a href="https://app.rakko.com.br/cadastro" class="btn-plano btn-plano-dark">Testar o Pro grátis</a>
+        <p class="plano-nota">Já é cliente? <a href="https://pay.kiwify.com.br/BmKDgNm" target="_blank" rel="noopener">Assine o Pro aqui</a> com o e-mail da sua conta.</p>
       </div>
     </div>
 
-    <p class="planos-note">Todos os recursos do Rakko em um único plano.<br><strong style="color:var(--ink); font-weight:500;">Você assina. A loja usa.</strong></p>
+    <p class="planos-note">Prefere pagar por ano? O <strong style="color:var(--ink); font-weight:500;">Rakko anual</strong> sai por R$629,99 (R$52,49 por mês).
+      <a href="https://wa.me/5584981022946?text=Quero%20assinar%20o%20plano%20anual%20do%20Rakko%20(R%24629%2C99)" target="_blank" rel="noopener" style="color:var(--ink); text-decoration:underline;">Fale com a gente</a>.<br>
+      <strong style="color:var(--ink); font-weight:500;">Você assina. A loja usa.</strong></p>
   </div>
 </section>
 
@@ -766,6 +794,10 @@ h3 { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
     <div class="faq-item" onclick="this.classList.toggle('open')">
       <div class="faq-q">Posso cancelar quando quiser? <span class="faq-icon">+</span></div>
       <div class="faq-a">No plano mensal, sim. Sem fidelidade e sem burocracia.</div>
+    </div>
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q">Qual a diferença entre o Rakko e o Rakko Pro? <span class="faq-icon">+</span></div>
+      <div class="faq-a">O Rakko tem tudo para o dia a dia da loja: caixa, estoque, clientes, condicional, catálogo e financeiro. O Rakko Pro tem tudo isso e mais os lembretes do dia no WhatsApp, promoções e cupons, metas de venda, análise de estoque, entrada de nota pelo XML, logins de vendedora e importação por planilha. No teste grátis de 15 dias você usa o Pro completo.</div>
     </div>
     <div class="faq-item" onclick="this.classList.toggle('open')">
       <div class="faq-q">Existe plano anual? <span class="faq-icon">+</span></div>
