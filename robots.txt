@@ -1,0 +1,6 @@
+# Rakko — ERP para lojas de moda
+# Todos os buscadores e assistentes de IA podem ler o site.
+User-agent: *
+Allow: /
+
+Sitemap: https://rakko.com.br/sitemap.xml
