@@ -1,0 +1,33 @@
+# Rakko
+
+> Rakko é o ERP da loja de roupa: um sistema de gestão online para lojas de moda no Brasil, com catálogo digital que vende pelo WhatsApp. A cliente escolhe a peça no celular e o pedido chega pronto para a loja, e caixa, estoque e financeiro ficam no mesmo lugar.
+
+## O que o Rakko faz
+
+- Catálogo digital tirado do próprio estoque: a cliente escolhe tamanho e quantidade e envia o pedido pelo WhatsApp, com pagamento por Pix
+- Caixa (PDV) com dinheiro, cartão e Pix, inclusive mais de uma forma na mesma venda
+- Estoque por cor e tamanho, que baixa sozinho a cada venda
+- Clientes, condicional, trocas e financeiro
+- Funciona no navegador do celular ou do computador, sem instalar nada
+
+## Planos (valores em reais)
+
+- Rakko: R$ 79,90 por mês ou R$ 799,00 por ano
+- Rakko Pro: R$ 149,90 por mês ou R$ 1.499,00 por ano. Acrescenta lembretes, promoções, metas, análise de estoque, entrada por XML, logins de vendedora e importação por planilha
+- Teste grátis de 15 dias, já com o Pro completo. Sem contrato, sem taxa de adesão, sem multa e sem fidelidade
+
+## Para quem é
+
+Lojas de roupa e moda pequenas e médias que vendem na loja física, pelo Instagram e pelo WhatsApp.
+
+## Links
+
+- Site: https://rakko.com.br/
+- Testar grátis: https://app.rakko.com.br/cadastro
+- Termos de uso: https://rakko.com.br/termos.html
+- Política de privacidade: https://rakko.com.br/privacidade.html
+
+## Contato
+
+- WhatsApp: +55 84 98102-2946
+- E-mail: suporte.rakko@gmail.com
